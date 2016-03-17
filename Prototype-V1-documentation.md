@@ -11,4 +11,8 @@ The Aquaponic system is built using a tuperware containter with a grow bed on to
  ![aquponic_tuperware_design](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/aquaponics_test_system.jpg)
 
 
-The system used a custom built micro-controller board:
+#### The system used a custom built micro-controller board:
+
+This is the most basic system is a ATmega328 with Arduino Optiboot, a crystal, 5v and 3.3v regulators, and a reset button. This will be the backbone the micro-controller. All hardware will be added to it, and all programming will be done to the ATmega328.
+
+![basic_ arduino](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/schematics/arduino_base.png)
