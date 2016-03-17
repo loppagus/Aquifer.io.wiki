@@ -13,3 +13,25 @@ The DESIGN:
 ![design_basis](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/aquaponics_test_system.jpg)
 
 
+
+
+***
+
+#### Stage 1:
+
+The most basic step is to the get the system off the ground to put together the tank and bed. The earlier the better, which I most profess I am not doing. But the point is to try to air off any chemicals in the water that may come out. In Boston, from what I understand the chlorine compound used in the water will not come out that way. Still I'm letting my system sit, secondly I've dechlorinated the water and let it sit with some hopes that some of the chemicals will air out.
+
+To create nurture bacterial colonization I added a decompostable seedling plug stuffed with dead plant material submerged into the grow bed along with the Bacterial started.
+
+##### Parts for the bed:
+* tupperware bottom
+* tupperware lid
+* vacuum formed bed section
+* water heater
+* aerator pump and stone
+* water 
+
+##### Optional: 
+* chlorine water treatment
+* bacterial system starter
+* some clean dead plant material
