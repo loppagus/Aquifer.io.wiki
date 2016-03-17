@@ -3,7 +3,7 @@
 ***
 
 ### An Opensource Data Collection and Visualization Framework
-### Ardiuno , Electron.io, and web based technologies
+###  Using Ardiuno , Electron.io, and web based technologies
 
 
 ***
