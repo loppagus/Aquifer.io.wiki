@@ -32,10 +32,12 @@ To create nurture bacterial colonization I added a decompostable seedling plug s
 * hydroponic expanded clay (any grow medium would work, do your research)
 * water 
 
-##### Optional: 
+##### Optional but pretty important: 
 * chlorine water treatment
 * bacterial system starter
 * some clean dead plant material
+* aquarium water filter 
+* fresh water test kit ( ammonia, ph, nitrates are the important ones)
 
 ####full system assembled
 
