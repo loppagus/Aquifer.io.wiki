@@ -1,7 +1,13 @@
 # Aquifer.io
 
-### opensource data collection and visualization framework
+***
+
+### An Opensource Data Collection and Visualization Framework
 ### Ardiuno , Electron.io, and web based technologies
 
 
+***
+
+
 for a full introduction: [here](https://github.com/loppagus/Aquifer.io/wiki/Aquifer.io-introduction)
+for prototype v1 documention : 
