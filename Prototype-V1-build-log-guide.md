@@ -41,7 +41,7 @@ To create nurture bacterial colonization I added a decompostable seedling plug s
 
 ####full system assembled
 
-Water, heater, aerator running, and the first stage of the grow bed filled with hydroponic clay. The plug is placed in the clay and covered to create ammonia. 
+Water, heater, aerator running, and the first stage of the grow bed filled with hydroponic clay. The plug is placed in the clay and covered to create ammonia. Water is kept at 75 f to keep bacterial growth possible. 
 
 ![stage 1](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/pictures/v1_stage_1.jpg)
 
