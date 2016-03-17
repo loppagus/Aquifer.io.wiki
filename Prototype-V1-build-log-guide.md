@@ -1,5 +1,5 @@
-This where the Prototype V1 build log/guide live;
-Here Post what I am actually doing in my build and specifics which are not really relavent to documentation which is more intended for an outline for you to use to design your own system.
+This where the Prototype V1 build log/guide lives;
+Here i Post what I am actually doing in my build and specifics which are not really relevant to THE documentation which is more intended for an outline for use to design your own system.
 
 So I'm building based off of the design in the documentation so if you are looking for way certain decisions where made they can all be found: [here](https://github.com/loppagus/Aquifer.io/wiki/Prototype-V1-documentation)
 
