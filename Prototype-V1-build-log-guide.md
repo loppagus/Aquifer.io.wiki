@@ -29,9 +29,16 @@ To create nurture bacterial colonization I added a decompostable seedling plug s
 * vacuum formed bed section
 * water heater
 * aerator pump and stone
+* hydroponic expanded clay (any grow medium would work, do your research)
 * water 
 
 ##### Optional: 
 * chlorine water treatment
 * bacterial system starter
 * some clean dead plant material
+
+####full system assembled
+
+Water, heater, aerator running, and the first stage of the grow bed filled with hydroponic clay. The plug is placed in the clay and covered to create ammonia. 
+
+![stage 1](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/pictures/v1_stage_1.jpg)
