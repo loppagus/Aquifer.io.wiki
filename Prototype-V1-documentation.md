@@ -11,3 +11,4 @@ The Aquaponic system is built using a tuperware containter with a grow bed on to
  ![aquponic_tuperware_design](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/aquaponics_test_system.jpg)
 
 
+The system used a custom built micro-controller board:
