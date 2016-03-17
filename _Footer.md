@@ -1,0 +1,1 @@
+this project (AQUIFER.IO) is opensource, and is presented as is. 
