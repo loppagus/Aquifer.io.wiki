@@ -2,7 +2,7 @@
 
 ***
 
-### An Opensource Data Collection and Visualization Framework
+### An Opensource Agricultural Data Collection and Visualization Framework
 ###  Using Ardiuno , Electron.io, and web based technologies
 
 
