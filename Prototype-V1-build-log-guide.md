@@ -4,7 +4,7 @@ Here Post what I am actually doing in my build and specifics which are not reall
 So I'm building based off of the design in the documentation so if you are looking for way certain decisions where made they can all be found: [here](https://github.com/loppagus/Aquifer.io/wiki/Prototype-V1-documentation)
 
 
-With that being said I'm glad you stopped by. Have a looking and maybe you will find something useful.
+With that being said I'm glad you stopped by. Have a look and maybe you will find something useful.
 EthanD.
 
 ***
