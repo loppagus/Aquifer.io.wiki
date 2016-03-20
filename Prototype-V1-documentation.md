@@ -20,6 +20,14 @@ The abstract of the control system is pretty straight forward: probes to collect
 
 #### The system used a custom built micro-controller board:
 
-This is the most basic system is a ATmega328 with Arduino Optiboot, a crystal, 5v and 3.3v regulators, and a reset button. This will be the backbone the micro-controller. All hardware will be added to it, and all programming will be done to the ATmega328.
+Built around the Atmega328, using the Arduino Optiboot, using a very standard set up. This core structure is depicted bellow, all additional hardware will interface with this core, including 5v+ and 3.3v+ power.
+
 
 ![basic_ arduino](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/schematics/arduino_base.png)
+
+The additional hardware include; a micro SD card interface, wifi module, physical buttons, and some trusty relays.
+
+* SD card : storing data and storing system state data. (explained later)
+* wifi module : transmitting data from the SD card to server and back.
+* buttons : power switch ( part of the core schematic), and for manual override of the relays. ie turning things on/off.
+* relays : will actually allow the micro-controller to control the A/C system. 
