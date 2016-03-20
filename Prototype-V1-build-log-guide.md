@@ -39,11 +39,14 @@ To create nurture bacterial colonization I added a decompostable seedling plug s
 * aquarium water filter 
 * fresh water test kit ( ammonia, ph, nitrates are the important ones)
 
-####full system assembled
+####base system assembled
 
-Water, heater, aerator running, and the first stage of the grow bed filled with hydroponic clay. The plug is placed in the clay and covered to create ammonia. Water is kept at 75 f to keep bacterial growth possible. 
+Water, heater, aerator running, and the first stage of the grow bed filled with hydroponic clay. The plug is placed in the clay and covered to create ammonia. Water is kept at 75 f to keep bacterial growth possible. I've let the system sit for a week. My test kits arrived later then I hoped but I have started to test the water. 
+
+
 
 ![stage 1](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/pictures/v1_stage_1.jpg)
 
+#### water treatment and system cycling
 
-
+I emptied out the clay into the container (adding in some more), added the aquarium water filter and did my first water test. 
