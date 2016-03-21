@@ -58,3 +58,7 @@ A lot of sediment has come off the expanded clay even though I wash it pretty th
 I have tested along the way, no ammonia was showing up despite the organic matter added until the last day, when I test right before I added the Koi. I left the water filter and aerator running all week to prepare the first fish. The ammonia was at .5 ppm before it was added. So with in a few days, we should be able to establish a bacteria colony officially.
 
 Also I put the added more clay and dumped it all into the water without the lid to give more contact with the water to start.
+
+#### Adding koi fish
+
+I went to buy a Japanese Koi. Luckily the Small Kois where very active and lively which should help making sure things go well. I had no problems introducing the fish to the tank. It was very energetic and very excited, but soon calmed down
