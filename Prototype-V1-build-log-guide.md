@@ -49,4 +49,12 @@ Water, heater, aerator running, and the first stage of the grow bed filled with 
 
 #### water treatment and system cycling
 
-I emptied out the clay into the container (adding in some more), added the aquarium water filter and did my first water test. 
+I emptied out the clay into the container (adding in some more), added the aquarium water filter and did my first water test. Things seemed pretty ok, Ph was Basic, 8.0. I was testing with a test with a value to high, leading me to think my Ph was 7.6. I brought it up to around 7.6-7.4. Which will be perfect for the Japanese Koi. 
+
+A lot of sediment has come off the expanded clay even though I wash it pretty thoroughly. Iv left it in hopes it will add more surface area. I will clean it out in the coming weeks as the tank seems more established.
+
+#### After cycle time of a week.
+
+I have tested along the way, no ammonia was showing up despite the organic matter added until the last day, when I test right before I added the Koi. I left the water filter and aerator running all week to prepare the first fish. The ammonia was at .5 ppm before it was added. So with in a few days, we should be able to establish a bacteria colony officially.
+
+Also I put the added more clay and dumped it all into the water without the lid to give more contact with the water to start.
