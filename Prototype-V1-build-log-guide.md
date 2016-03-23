@@ -62,3 +62,7 @@ Also I put the added more clay and dumped it all into the water without the lid 
 #### Adding koi fish
 
 I went to buy a Japanese Koi. Luckily the Small Kois where very active and lively which should help making sure things go well. I had no problems introducing the fish to the tank. It was very energetic and very excited, but soon calmed down
+
+I'm waiting on my hardware to arrive so I can actually do a build. But in the mean time I been working on the software components.
+
+The ammonia in the system has been going up steadily as expected, but there has been no action on the nitrate or nitrite levels. So its safe to assume the bio-filter is still establishing itself. This is ok because the plants had be sprouted by a window, and while i was away their growth was stunted. So the have been just getting back on track and by the end of the week their roots could be possible ready for the tank. 
