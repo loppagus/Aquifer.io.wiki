@@ -8,4 +8,3 @@ Probes and relays display state changes as electrical values, these values are c
 Easier said than done. But luckily this is accomplishable with mostly only introductory languages.
 
 
-``
