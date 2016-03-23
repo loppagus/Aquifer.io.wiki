@@ -6,7 +6,11 @@ The current stack is arduino (c), storing data on an sd card, then transmiting i
 
 To create a field ready interface that is deployable into the field with out a lot of groundup work I turned to [Ionic.io](http://ionicframework.com/). Ionic will help us stay to the JS, HTML, CSS, NODE.js requirement with the added functionality of SASS.
 
+Full software component is explained [here](https://github.com/loppagus/Aquifer.io/wiki/software-introduction)
+
 
 For complete documentation look [here](https://github.com/loppagus/Aquifer.io/wiki/Prototype-V1-documentation). 
+
+
 
 
