@@ -66,3 +66,7 @@ I went to buy a Japanese Koi. Luckily the Small Kois where very active and livel
 I'm waiting on my hardware to arrive so I can actually do a build. But in the mean time I been working on the software components.
 
 The ammonia in the system has been going up steadily as expected, but there has been no action on the nitrate or nitrite levels. So its safe to assume the bio-filter is still establishing itself. This is ok because the plants had be sprouted by a window, and while i was away their growth was stunted. So the have been just getting back on track and by the end of the week their roots could be possible ready for the tank. 
+
+### electronics prototype build
+
+Things where going all fine in danady in this department for a long time. In fact all up Untill i had to get the FTDI to actually up load a .ino file the thing just wont do it. 
