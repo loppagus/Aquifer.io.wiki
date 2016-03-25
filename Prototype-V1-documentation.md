@@ -31,3 +31,8 @@ The additional hardware include; a micro SD card interface, wifi module, physica
 * wifi module : transmitting data from the SD card to server and back.
 * buttons : power switch ( part of the core schematic), and for manual override of the relays. ie turning things on/off.
 * relays : will actually allow the micro-controller to control the A/C system. 
+
+
+This most basic set up will allow for automation and for the movement and storage of data, which is exactly what we are looking for. 
+
+
