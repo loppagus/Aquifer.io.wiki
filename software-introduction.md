@@ -32,11 +32,10 @@ The design of the software is completely based around data flow. HTTP protocol i
 
 *******
 
-### App design 
+# App design 
 
 Ionic is pretty nifty to say the least. I'm not an expert on it but read up on it before trying to us it....
-The idea is simply that using angular to call on a 
-
+The idea is simply that using angular to call on a http get and read string from php file that will display the sql query. That Query will Be an array of numbers. 
 
 
 
@@ -48,3 +47,17 @@ The idea is simply that using angular to call on a
       $scope.data = response.data.records;}`
      );
 ```
+
+Taking that data we can easly build Js interface. Currently in development.
+
+
+*******
+
+
+#Micro controller
+
+
+To control the micro controller we have to first build it. Then currently using an FTDI chip to upload sketches to the arduino bootloader which is burned onto the chip. The IDE will make it easy to program and interface with the chip. The chip will first check for the files in the SD to make sure it can write to them. The file will store the values collected from the probes as well as the states of the Relays. This is important. The relay states will be stored as values 0 , 1. This means if we change that value in the server when we update the chip with the new state the relay will trigger. 
+
+
+The chip will transfer the data via http protocol to the server either via ethernet or wifi. Then the app will take over from there. 
