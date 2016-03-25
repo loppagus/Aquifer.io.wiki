@@ -8,7 +8,7 @@ I won't go into all the details of the aquaponic system but I will give a detail
 ***
 The Aquaponic system is built using a tuperware containter with a grow bed on top in raft style. 
 
- ![aquponic_tuperware_design](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/aquaponics_test_system.jpg)
+ ![aquponic_tuperware_design](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/proto1%20documents/AQUIFER.IO.jpg)
 
 
 The abstract of the control system is pretty straight forward: probes to collect data and to use as external triggers. Then using relays to control the systems which will actually have any effect on the system; heater, lights, aerator.
