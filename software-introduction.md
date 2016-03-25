@@ -35,8 +35,16 @@ The design of the software is completely based around data flow. HTTP protocol i
 ### App design 
 
 Ionic is pretty nifty to say the least. I'm not an expert on it but read up on it before trying to us it....
-The idea is simply that using angular 
+The idea is simply that using angular to call on a 
 
 
 
 
+```javascript
+.controller('dataCtrl',function($scope, $http){
+   /n $http.get("http://localhost:80/aquifer.io/data.php")
+    .then(function (response)`
+      {
+      $scope.data = response.data.records;}`
+     );
+```
