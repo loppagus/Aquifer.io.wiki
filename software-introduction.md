@@ -7,4 +7,8 @@ Probes and relays display state changes as electrical values, these values are c
 
 Easier said than done. But luckily this is accomplishable with mostly only introductory languages.
 
-
+| name | purpose | Description | 
+| ------ | ------ | ----------- |
+| c  | data is collected from probes transported to a data storage, then relayed via http | medium level language  but using arduino ide programming is very beginner friendly|
+| php | php will be used to interface with the sql sever serving and uploading data from the micro controller | language is pretty straight forward and not a lot is needed |
+| JS  | most front-end functionality will be programmed with JS or a library of it | high level language which is a good language to know + node.js |
