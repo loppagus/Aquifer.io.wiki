@@ -19,8 +19,9 @@ Easier said than done. But luckily this is accomplishable with mostly only intro
 
 ### Frameworks
 
-| Option | Description |
-| ------ | ----------- |
-| data   | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default. |
-| ext    | extension to be used for dest files. |
+| name | Description | Use|
+| ------ | ----------- | --- |
+| Electron.io   | HTML and node.js based desktop side app application chromium based system exploiting npm modules any very good system to build applications quickly and with an front end that can be built with css or any other js framework like bootstrap | (Prototype) make an easy to learn system that can be deployed on any system (Win, OSX, LINUX). |
+| SLQ server | engine to be used for processing templates. Handlebars is the default. |
+| Ionic.io | extension to be used for dest files. |
+| Arduino | extension to be used for dest files. |
