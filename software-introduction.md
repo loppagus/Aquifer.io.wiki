@@ -49,6 +49,8 @@ The idea is simply that using angular to call on a http get and read string from
 ```
 
 Taking that data we can easly build Js interface. Currently in development. That being said I've pumped out some Wire-frames and got to building the core of the app.
+ 
+![wire frame](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/proto1%20documents/app_lay_out_1.jpg)
 
 ![ionic base](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/designs/prototype_app.jpg)
 
