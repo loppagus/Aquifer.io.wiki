@@ -7,6 +7,8 @@ Probes and relays display state changes as electrical values, these values are c
 
 Easier said than done. But luckily this is accomplishable with mostly only introductory languages.
 
+### Languages
+
 | name | purpose | Description | 
 | ------ | ------ | ----------- |
 | c  | data is collected from probes transported to a data storage, then relayed via http | medium-low level language  but using arduino ide programming is very beginner friendly|
@@ -14,3 +16,11 @@ Easier said than done. But luckily this is accomplishable with mostly only intro
 | JS  | most front-end functionality will be programmed with JS or a library of it | high level language which is a good language to know + node.js |
 | HTML  | used a lot in ionic.io for the front end | high level language, usually the first language people learn |
 | CSS | Styling | high level language, usually learned side by side with HTML |
+
+### Frameworks
+
+| Option | Description |
+| ------ | ----------- |
+| data   | path to data files to supply the data that will be passed into templates. |
+| engine | engine to be used for processing templates. Handlebars is the default. |
+| ext    | extension to be used for dest files. |
