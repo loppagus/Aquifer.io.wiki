@@ -13,4 +13,4 @@ Easier said than done. But luckily this is accomplishable with mostly only intro
 | php | php will be used to interface with the sql sever serving and uploading data from the micro controller | language is pretty straight forward and not a lot is needed |
 | JS  | most front-end functionality will be programmed with JS or a library of it | high level language which is a good language to know + node.js |
 | HTML  | used a lot in ionic.io for the front end | high level language, usually the first language people learn |
-| HTML  | used a lot in ionic.io for the front end | high level language, usually the first language people learn |
+| CSS | Styling | high level language, usually learned side by side with HTML |
