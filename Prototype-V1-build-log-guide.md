@@ -10,7 +10,7 @@ EthanD.
 ***
 The DESIGN: 
 
-![design_basis](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/aquaponics_test_system.jpg)
+![design_basis](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/proto1%20documents/AQUIFER.IO.jpg)
 
 
 
