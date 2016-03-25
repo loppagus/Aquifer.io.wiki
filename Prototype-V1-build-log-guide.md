@@ -59,6 +59,12 @@ I have tested along the way, no ammonia was showing up despite the organic matte
 
 Also I put the added more clay and dumped it all into the water without the lid to give more contact with the water to start.
 
+#### Plant incubator 
+
+Before the plants can hit the pond, they are going to need a strong root system and be very healthy. Unfortunatly because i started to sprout some seeds before I got a grow light, so they are a little wonky. But I got my light, so they should be on track to be in the water in a few weeks at the latest. 
+
+![grow space](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/pictures/grow%20area.jpg)
+
 #### Adding koi fish
 
 I went to buy a Japanese Koi. Luckily the Small Kois where very active and lively which should help making sure things go well. I had no problems introducing the fish to the tank. It was very energetic and very excited, but soon calmed down
@@ -67,6 +73,11 @@ I'm waiting on my hardware to arrive so I can actually do a build. But in the me
 
 The ammonia in the system has been going up steadily as expected, but there has been no action on the nitrate or nitrite levels. So its safe to assume the bio-filter is still establishing itself. This is ok because the plants had be sprouted by a window, and while i was away their growth was stunted. So the have been just getting back on track and by the end of the week their roots could be possible ready for the tank. 
 
+![sprout the koi](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/pictures/sprout.jpg)
+
 ### electronics prototype build
 
 Things where going all fine in danady in this department for a long time. In fact all up Untill i had to get the FTDI to actually up load a .ino file the thing just wont do it. 
+
+
+![proto build](https://raw.githubusercontent.com/loppagus/Aquifer.io/master/documentation%20resources/pictures/micro%20conrtoller.jpg)
