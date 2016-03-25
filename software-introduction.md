@@ -11,8 +11,8 @@ Easier said than done. But luckily this is accomplishable with mostly only intro
 
 | name | purpose | Description | 
 | ------ | ------ | ----------- |
-| c  | data is collected from probes transported to a data storage, then relayed via http | medium-low level language  but using arduino ide programming is very beginner friendly|
-| php | php will be used to interface with the sql sever serving and uploading data from the micro controller | language is pretty straight forward and not a lot is needed |
+| [C/C++ (arduino)](https://www.arduino.cc/en/Reference/HomePage)  | data is collected from probes transported to a data storage, then relayed via http | medium-low level language  but using arduino ide programming is very beginner friendly|
+| php| php will be used to interface with the sql sever serving and uploading data from the micro controller | language is pretty straight forward and not a lot is needed |
 | JS  | most front-end functionality will be programmed with JS or a library of it | high level language which is a good language to know + node.js |
 | HTML  | used a lot in ionic.io for the front end | high level language, usually the first language people learn |
 | CSS | Styling | high level language, usually learned side by side with HTML |
@@ -20,8 +20,23 @@ Easier said than done. But luckily this is accomplishable with mostly only intro
 ### Frameworks
 
 | name | Description | Use|
-| ------ | ----------- | --- |
+| ------ | -------- | -------- |
 | Electron.io   | HTML and node.js based desktop side app application chromium based system exploiting npm modules any very good system to build applications quickly and with an front end that can be built with css or any other js framework like bootstrap | (Prototype) make an easy to learn system that can be deployed on any system (Win, OSX, LINUX). |
-| SLQ server | engine to be used for processing templates. Handlebars is the default. |
-| Ionic.io | extension to be used for dest files. |
-| Arduino | extension to be used for dest files. |
+| SLQ server | can be any SQL sever , WAMP, LAMP, MAMP. | A server that can be accessed via http that server and store data |
+| Ionic.io | A HTML based app system which uses angular to control all the components which is then built for a specific platform: Android, IOS. | HTML and Angular make an reasonably easy platform to learn and build a working app which can interface with http |
+| Arduino | Using the arduino ide we can use the arduino bootloader on the micro controller. We lose some space but it increased ease of learning and makes things fairly stream-line to use.  |
+
+*******
+
+The design of the software is completely based around data flow. HTTP protocol is used to get data the server to the application regardless of the framework. At this moment the goals is to create an easy to build and design app. Ionic is kind of perfect for this. Built around Angular, we can interface with a server and call data. The arrays that are being created and sent between the server the and microcontroller can be simply be 1 , 0 . This will call high's and low's turing on and off arrays for manual control. The probes will simply dump data to the sever than can be used simply as a storage location for the data that can be called on by an app. 
+
+*******
+
+### App design 
+
+Ionic is pretty nifty to say the least. I'm not an expert on it but read up on it before trying to us it....
+The idea is simply that using angular 
+
+
+
+
